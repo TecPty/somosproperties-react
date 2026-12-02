@@ -759,5 +759,9 @@
     "title": "Terrenos",
     "subtitle": "{count} propiedades encontradas",
     "loading": "Cargando..."
+  },
+  "navidad": {
+    "heroBadge": "Felices fiestas",
+    "footerGreeting": "Les deseamos felices fiestas y un próspero 2027"
   }
 }

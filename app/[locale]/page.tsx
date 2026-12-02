@@ -9,6 +9,7 @@ import OptimizedImage from "@/components/optimized-image"
 import { SchemaMarkupMultiple } from "@/components/schema-markup"
 import { GiveawayModal } from "@/components/giveaway-modal"
 import { GiveawayConfetti } from "@/components/giveaway-confetti"
+import { NavidadSnow, NavidadHeroBadge } from "@/components/navidad"
 import type { Property } from "@/lib/types"
 import { properties as allPropertiesData } from "@/lib/properties"
 import { formatPrice } from "@/lib/formatters"
@@ -89,9 +90,13 @@ export default async function HomePage({ params }: { params: Promise<{ locale: s
         
         {/* Overlay oscuro para legibilidad */}
         <div className="absolute inset-0 bg-black/40" />
+
+        {/* Navidad: nieve suave (solo en diciembre o con ?navidad=1) */}
+        <NavidadSnow />
         
         {/* Contenido del Hero - Versión simplificada */}
         <div className="container-custom text-center relative z-10">
+          <NavidadHeroBadge />
           <h1 className="text-4xl md:text-7xl font-bold mb-6 text-white drop-shadow-lg leading-tight max-w-4xl mx-auto tracking-tight">
             {t('hero.title')}
           </h1>

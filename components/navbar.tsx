@@ -10,6 +10,7 @@ import { usePathname } from "next/navigation"
 import MobileNavDrawer from "@/components/mobile-nav-drawer"
 import PropertySearchInput from "@/components/property-search-input"
 import { usePropertySearchBridge } from "@/components/property-search-bridge"
+import { NavidadLights } from "@/components/navidad"
 
 export type NavChild = { href: string; label: string }
 export type NavLink = { href: string; label: string; children?: NavChild[] }
@@ -471,6 +472,9 @@ export default function Navbar() {
           </div>
         </div>
       </div>
+
+      {/* Navidad: guirnalda de luces bajo el menú */}
+      <NavidadLights />
 
       <MobileNavDrawer
         id="mobile-nav-drawer"
