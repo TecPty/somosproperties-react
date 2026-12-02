@@ -1,0 +1,77 @@
+/* Estilos del tema navideño (components/navidad.tsx · fechas en lib/navidad.ts).
+   Van en un CSS module propio, no en globals.css, para que siempre se incluyan en el build. */
+.lights {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -22px;
+  height: 26px;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 1;
+  /* Cable en curva, color navy de la marca */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='46' height='26' viewBox='0 0 46 26'%3E%3Cpath d='M0 1 Q23 15 46 1' fill='none' stroke='%231A2131' stroke-opacity='.7' stroke-width='1.4'/%3E%3C/svg%3E");
+  background-repeat: repeat-x;
+  background-size: 46px 26px;
+}
+.bulb {
+  position: absolute;
+  top: 9px;
+  width: 9px;
+  height: 13px;
+  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  background: var(--bulb);
+  box-shadow: 0 0 8px 2px var(--bulb);
+  animation: navidad-twinkle 2.4s ease-in-out infinite;
+}
+.bulb::before {
+  content: "";
+  position: absolute;
+  top: -3px;
+  left: 2.5px;
+  width: 4px;
+  height: 3.5px;
+  border-radius: 1px;
+  background: #1A2131;
+}
+@keyframes navidad-twinkle {
+  0%, 100% { opacity: 1; box-shadow: 0 0 10px 3px var(--bulb); }
+  50%      { opacity: 0.55; box-shadow: 0 0 3px 0 var(--bulb); }
+}
+
+.snow {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+  container-type: size;
+}
+.flake {
+  position: absolute;
+  top: -8px;
+  border-radius: 9999px;
+  background: #ffffff;
+  filter: blur(0.3px);
+  animation-name: navidad-snow;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+@keyframes navidad-snow {
+  0%   { transform: translate3d(0, 0, 0); }
+  50%  { transform: translate3d(var(--drift, 0px), 55cqh, 0); }
+  100% { transform: translate3d(0, calc(100cqh + 16px), 0); }
+}
+
+.badge {
+  animation: badge-in 0.6s ease-out both;
+}
+
+@keyframes badge-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snow { display: none; }
+  .bulb { animation: none; }
+}
