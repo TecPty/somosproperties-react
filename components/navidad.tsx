@@ -7,6 +7,7 @@
 
 import { useTranslations } from "next-intl"
 import { useNavidad } from "@/hooks/use-navidad"
+import styles from "./navidad.module.css"
 
 const BULB_COLORS = ["#E1C26A", "#3898EC", "#F4E4B8", "#0082f3"]
 const BULB_SPACING = 46
@@ -24,11 +25,11 @@ export function NavidadLights() {
   if (!active) return null
 
   return (
-    <div className="navidad-lights" aria-hidden="true">
+    <div className={styles.lights} aria-hidden="true">
       {Array.from({ length: BULB_COUNT }, (_, i) => (
         <span
           key={i}
-          className="navidad-bulb"
+          className={styles.bulb}
           style={{
             left: i * BULB_SPACING + BULB_SPACING / 2 - 4.5,
             ["--bulb" as string]: BULB_COLORS[i % BULB_COLORS.length],
@@ -48,13 +49,13 @@ export function NavidadSnow() {
   if (!active) return null
 
   return (
-    <div className="navidad-snow" aria-hidden="true">
+    <div className={styles.snow} aria-hidden="true">
       {Array.from({ length: FLAKE_COUNT }, (_, i) => {
         const size = 2 + seeded(i, 2) * 4
         return (
           <span
             key={i}
-            className="navidad-flake"
+            className={styles.flake}
             style={{
               left: `${(seeded(i, 3) * 100).toFixed(2)}%`,
               width: size,
@@ -87,7 +88,7 @@ export function NavidadHeroBadge() {
 
   return (
     <div className="mb-4 sm:mb-6 flex justify-center">
-      <span className="navidad-badge inline-flex items-center gap-2 rounded-full border border-[#E1C26A]/70 bg-[#1A2131]/55 px-4 py-1.5 text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-[#F4E4B8] backdrop-blur-sm shadow-lg">
+      <span className={`${styles.badge} inline-flex items-center gap-2 rounded-full border border-[#E1C26A]/70 bg-[#1A2131]/55 px-4 py-1.5 text-xs sm:text-sm font-semibold uppercase tracking-[0.2em] text-[#F4E4B8] backdrop-blur-sm shadow-lg`}>
         <Star className="h-3 w-3 sm:h-3.5 sm:w-3.5 text-[#E1C26A]" />
         {t("heroBadge")}
         <Star className="h-3 w-3 sm:h-3.5 sm:w-3.5 text-[#E1C26A]" />
