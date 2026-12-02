@@ -759,5 +759,9 @@
     "title": "Land",
     "subtitle": "{count} properties found",
     "loading": "Loading..."
+  },
+  "navidad": {
+    "heroBadge": "Happy holidays",
+    "footerGreeting": "Wishing you happy holidays and a prosperous 2027"
   }
 }

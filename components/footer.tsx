@@ -4,6 +4,7 @@ import Link from "next/link"
 import OptimizedImage from "@/components/optimized-image"
 import { CONTACT } from "@/lib/config"
 import { useTranslations, useLocale } from "next-intl"
+import { NavidadFooterGreeting } from "@/components/navidad"
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -225,6 +226,7 @@ export default function Footer() {
       {/* Copyright Bar */}
       <div className="bg-[#333333]">
         <div className="container-custom py-4">
+          <NavidadFooterGreeting />
           <p className="text-center text-sm text-white/60">
             {t('copyright', { year: currentYear })}
           </p>
