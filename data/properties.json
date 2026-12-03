@@ -1192,7 +1192,7 @@
         "Estacionamiento techado"
       ],
       "featured": true,
-      "status": "sold",
+      "status": "available",
       "tier": "premium",
       "highlights": [
         "Precio $480,000 (negociable)",
@@ -6442,7 +6442,7 @@
         "Seguridad 24/7"
       ],
       "featured": false,
-      "status": "sold",
+      "status": "available",
       "highlights": [
         "188 m² en Torre 100",
         "Precio $400,000",
