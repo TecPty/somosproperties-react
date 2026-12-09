@@ -56,6 +56,15 @@
   animation-timing-function: linear;
   animation-iteration-count: infinite;
 }
+/* Capa fija en toda la web: debajo del menú (z-50) y sin bloquear clics.
+   La sombra azul marino hace visibles los copos sobre fondos blancos. */
+.snowPage {
+  position: fixed;
+  z-index: 40;
+}
+.snowPage .flake {
+  box-shadow: 0 0 3px rgba(26, 33, 49, 0.35);
+}
 @keyframes navidad-snow {
   0%   { transform: translate3d(0, 0, 0); }
   50%  { transform: translate3d(var(--drift, 0px), 55cqh, 0); }

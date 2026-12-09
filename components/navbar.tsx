@@ -371,7 +371,7 @@ export default function Navbar() {
               height={110}
               priority
               sizes="(min-width: 1024px) 100px, (min-width: 640px) 96px, 88px"
-              className="h-auto w-[88px] sm:w-[96px] lg:w-[100px]"
+              className="h-auto w-[84px] translate-y-1 sm:w-[96px] sm:translate-y-0 lg:w-[92px] lg:translate-y-1"
             />
           </Link>
 

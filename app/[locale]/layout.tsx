@@ -10,6 +10,7 @@ import ConsentLayout from "@/components/consent-layout"
 import Navbar from "@/components/navbar"
 import { PropertySearchBridgeProvider } from "@/components/property-search-bridge"
 import Footer from "@/components/footer"
+import { NavidadSnow } from "@/components/navidad"
 
 export async function generateMetadata({
   params
@@ -70,6 +71,8 @@ export default async function LocaleLayout({
                   {children}
                 </main>
                 <Footer />
+                {/* Navidad: nevada ligera en toda la web (solo en diciembre o con ?navidad=1) */}
+                <NavidadSnow variant="page" />
               </PropertySearchBridgeProvider>
             </RootLayoutClient>
           </NextIntlClientProvider>
