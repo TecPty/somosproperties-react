@@ -364,7 +364,7 @@ export default function Navbar() {
           {/* Logo */}
           <Link href={`/${locale}`} className="flex items-center shrink-0">
             <OptimizedImage
-              src="/images/logo-somosproperties-250x250px-transparente.webp"
+              src="/images/logo-somosproperties-navidad.webp"
               alt="SOMOS Properties"
               type="small"
               width={110}
