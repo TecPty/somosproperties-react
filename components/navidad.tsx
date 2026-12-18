@@ -41,29 +41,45 @@ export function NavidadLights() {
   )
 }
 
-const FLAKE_COUNT = 46
+type SnowVariant = "hero" | "page"
 
-/** Nieve suave sobre el video del hero. Se oculta si el usuario prefiere menos movimiento. */
-export function NavidadSnow() {
+// hero: nevada densa sobre el video de portada.
+// page: nevada más ligera, fija sobre todo el sitio (todas las páginas).
+const SNOW_CONFIG: Record<SnowVariant, { count: number; minSize: number; maxSize: number; minDur: number; maxDur: number; salt: number }> = {
+  hero: { count: 150, minSize: 2, maxSize: 9, minDur: 7, maxDur: 16, salt: 0 },
+  page: { count: 60, minSize: 3, maxSize: 7, minDur: 12, maxDur: 22, salt: 50 },
+}
+
+/**
+ * Nieve navideña. Se oculta si el usuario prefiere menos movimiento.
+ * - variant "hero": dentro del hero de la portada.
+ * - variant "page": capa fija en toda la web (se monta en el layout).
+ */
+export function NavidadSnow({ variant = "hero" }: { variant?: SnowVariant }) {
   const active = useNavidad()
   if (!active) return null
 
+  const c = SNOW_CONFIG[variant]
   return (
-    <div className={styles.snow} aria-hidden="true">
-      {Array.from({ length: FLAKE_COUNT }, (_, i) => {
-        const size = 2 + seeded(i, 2) * 4
+    <div className={variant === "page" ? `${styles.snow} ${styles.snowPage}` : styles.snow} aria-hidden="true">
+      {Array.from({ length: c.count }, (_, i) => {
+        const r = seeded(i, 2 + c.salt)
+        const size = c.minSize + r * (c.maxSize - c.minSize)
+        // Copos grandes = más cerca: caen más rápido y un poco desenfocados.
+        const dur = c.maxDur - r * (c.maxDur - c.minDur) + seeded(i, 5 + c.salt) * 3
         return (
           <span
             key={i}
             className={styles.flake}
             style={{
-              left: `${(seeded(i, 3) * 100).toFixed(2)}%`,
+              left: `${(seeded(i, 3 + c.salt) * 100).toFixed(2)}%`,
               width: size,
               height: size,
-              opacity: 0.45 + seeded(i, 4) * 0.5,
-              animationDuration: `${(9 + seeded(i, 5) * 9).toFixed(2)}s`,
-              animationDelay: `-${(seeded(i, 6) * 18).toFixed(2)}s`,
-              ["--drift" as string]: `${Math.round(seeded(i, 7) * 60 - 30)}px`,
+              opacity: 0.5 + seeded(i, 4 + c.salt) * 0.45,
+              filter: size > 6.5 ? "blur(1px)" : undefined,
+              animationDuration: `${dur.toFixed(2)}s`,
+              animationDelay: `-${(seeded(i, 6 + c.salt) * dur).toFixed(2)}s`,
+              ["--drift" as string]: `${Math.round(seeded(i, 7 + c.salt) * 80 - 40)}px`,
             }}
           />
         )
