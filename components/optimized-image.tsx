@@ -101,6 +101,10 @@ export default function OptimizedImage({
 }: OptimizedImageProps) {
   const [isLoading, setIsLoading] = useState(true)
   const [hasError, setHasError] = useState(false)
+  // Si el optimizador de Vercel falla (p. ej. 402 por cuota agotada),
+  // se reintenta una vez con el archivo original antes de mostrar error.
+  const [unoptimizedSrc, setUnoptimizedSrc] = useState<string | null>(null)
+  const useOriginal = unoptimizedSrc === src
 
   const handleLoadingComplete = useCallback(() => {
     setIsLoading(false)
@@ -108,10 +112,14 @@ export default function OptimizedImage({
   }, [onLoad])
 
   const handleError = useCallback(() => {
+    if (!useOriginal) {
+      setUnoptimizedSrc(src)
+      return
+    }
     setHasError(true)
     setIsLoading(false)
     onError?.()
-  }, [onError])
+  }, [onError, src, useOriginal])
 
   // Generar sizes responsivos si no se proporcionan
   const imageSizes = customSizes || generateSizes()
@@ -138,6 +146,7 @@ export default function OptimizedImage({
           src={src}
           alt={alt}
           fill
+          unoptimized={useOriginal}
           sizes={imageSizes}
           priority={priority}
           loading={priority ? "eager" : "lazy"}
@@ -197,6 +206,7 @@ export default function OptimizedImage({
       <Image
         src={src}
         alt={alt}
+        unoptimized={useOriginal}
         width={width}
         height={height}
         sizes={imageSizes}
