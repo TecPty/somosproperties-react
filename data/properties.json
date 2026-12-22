@@ -17,6 +17,9 @@
       "images": [
         "/images/properties/pacific-point/units/23/10.webp",
         "/images/properties/pacific-point/units/23/17.webp",
+        "/images/properties/pacific-point/units/23/terraza-posterior.webp",
+        "/images/properties/pacific-point/units/23/cocina-amplia.webp",
+        "/images/properties/pacific-point/units/23/balcon-vista-mar.webp",
         "/images/properties/pacific-point/units/23/1.webp",
         "/images/properties/pacific-point/units/23/8.webp",
         "/images/properties/pacific-point/units/23/2.webp",
@@ -616,7 +619,7 @@
     },
     {
       "id": 242,
-      "title": "The Towers Business Plaza - Planta Baja Frente a Calle 50",
+      "title": "The Towers Business Plaza - Local 1-D Planta Baja Frente a Calle 50",
       "slug": "the-towers-business-plaza-local-planta-baja-calle-50",
       "type": "Local",
       "category": "Comercial",
@@ -971,13 +974,13 @@
     },
     {
       "id": 26,
-      "title": "The Towers Business Plaza - División Local 2-A (139.50 m²)",
+      "title": "The Towers Business Plaza - Local 2-A Nivel 2 (139.50 m²)",
       "slug": "the-towers-business-plaza-local-2a-nivel-2",
       "type": "Local",
       "category": "Comercial",
       "operation": "Venta/Alquiler",
-      "price": 0,
-      "pricePerMonth": null,
+      "price": 397500,
+      "pricePerMonth": 2238,
       "location": "Calle 50, Ciudad de Panamá",
       "city": "Ciudad de Panamá",
       "district": "San Francisco",
@@ -991,13 +994,15 @@
         "/images/properties/the-towers-business-plaza/property-026/5.webp",
         "/images/properties/the-towers-business-plaza/property-026/6.webp",
         "/images/properties/the-towers-business-plaza/property-026/7.webp",
+        "/images/properties/the-towers-business-plaza/property-026/8.webp",
+        "/images/properties/the-towers-business-plaza/property-026/9.webp",
         "/images/properties/the-towers-business-plaza/local-1a-nivel-1/local-1a-interior-01.webp"
       ],
       "planos": [],
-      "description": "División del Local 2-A, The Towers Business Plaza, Calle 50. 139.50 m². Disponible para venta o alquiler. Consulte el precio con nuestro equipo.",
+      "description": "Local 2-A en Nivel 2 de The Towers Business Plaza, Calle 50, frente a Terpel. 139.50 m². Alquiler con opción a compra: $2,238/mes | Venta: $397,500. Mantenimiento $313.87/mes. Seguridad y 6 estacionamientos bajo techo. Ubicación estratégica con alto tráfico vehicular.",
       "amenities": [
-        "Local Comercial en Venta/Alquiler",
-        "División Local 2-A",
+        "Alquiler con opción a compra",
+        "Local 2-A",
         "Calle 50",
         "139.50 m²",
         "Ubicación Estratégica",
@@ -1009,11 +1014,59 @@
       "featured": true,
       "status": "available",
       "highlights": [
-        "139.50 m² - División Local 2-A",
-        "Disponible para venta o alquiler",
-        "Ubicación en Calle 50"
+        "139.50 m² en Nivel 2",
+        "Alquiler con opción a compra: $2,238/mes",
+        "Venta: $397,500",
+        "Mantenimiento: $313.87/mes",
+        "6 estacionamientos bajo techo"
       ],
-      "description_en": "Division of Unit 2-A, The Towers Business Plaza, Calle 50. 139.50 m². Available for sale or rent. Contact our team for pricing."
+      "description_en": "Unit 2-A on Level 2 at The Towers Business Plaza, Calle 50, across from Terpel. 139.50 m². Rent with option to buy: $2,238/month | Sale: $397,500. HOA $313.87/month. Security and 6 covered parking spots.",
+      "rentToOwn": true
+    },
+    {
+      "id": 2024,
+      "title": "The Towers Business Plaza - Local 2-C Nivel 2 (94.41 m²)",
+      "slug": "the-towers-business-plaza-local-2c-nivel-2",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Venta/Alquiler",
+      "rentToOwn": true,
+      "price": 244400,
+      "pricePerMonth": 1500,
+      "location": "Calle 50, Ciudad de Panamá",
+      "city": "Ciudad de Panamá",
+      "district": "San Francisco",
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "area": 94.41,
+      "builtYear": 2024,
+      "featured": true,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/the-towers-business-plaza/local-1a-nivel-1/local-1a-interior-01.webp",
+      "images": [
+        "/images/properties/the-towers-business-plaza/local-1a-nivel-1/local-1a-interior-01.webp"
+      ],
+      "planos": [],
+      "description": "Local 2-C en Nivel 2 de The Towers Business Plaza, Calle 50, frente a Terpel. 94.41 m². Alquiler con opción a compra: $1,500/mes | Venta: $244,400. Mantenimiento $212/mes. Sistema de ducto central de aire incluido. Seguridad y estacionamiento bajo techo.",
+      "description_en": "Unit 2-C on Level 2 at The Towers Business Plaza, Calle 50, across from Terpel. 94.41 m². Rent with option to buy: $1,500/month | Sale: $244,400. HOA $212/month. Central air duct system included. Security and covered parking.",
+      "highlights": [
+        "94.41 m² en Nivel 2",
+        "Alquiler con opción a compra: $1,500/mes",
+        "Venta: $244,400",
+        "Mantenimiento: $212/mes",
+        "Ducto central de aire incluido"
+      ],
+      "amenities": [
+        "Alquiler con opción a compra",
+        "Local 2-C",
+        "Calle 50, frente a Terpel",
+        "94.41 m²",
+        "Sistema de ducto central de aire incluido",
+        "Seguridad",
+        "Estacionamiento bajo techo"
+      ]
     },
     {
       "id": 268,

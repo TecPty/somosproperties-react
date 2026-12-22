@@ -93,11 +93,11 @@ export default function PropertyCard({ property }: PropertyCardProps) {
           )}
 
           {/* Operation badge */}
-          <div className={`absolute z-10 ${isPremiumProperty ? "top-9 left-2 sm:top-11 sm:left-3" : "top-2 left-2 sm:top-3 sm:left-3"}`}>
-            <span className={`px-2 sm:px-2.5 py-1 rounded-md text-[10px] sm:text-xs font-bold text-white shadow-sm tracking-wide ${
+          <div className={`absolute z-10 ${isPremiumProperty ? "top-9 left-2 right-2 sm:top-11 sm:left-3" : "top-2 left-2 right-2 sm:top-3 sm:left-3"}`}>
+            <span className={`inline-block leading-tight px-2 sm:px-2.5 py-1 rounded-md text-[10px] sm:text-xs font-bold text-white shadow-sm tracking-wide ${
               property.operation === "Venta" ? "bg-[#28a745]" : "bg-[#3898EC]"
             }`}>
-              {isSaleAndRent ? `${t('sale')} / ${t('rent')}`.toUpperCase() : property.operation === "Venta" ? t('sale').toUpperCase() : t('rent').toUpperCase()}
+              {property.rentToOwn ? t('rentToOwn').toUpperCase() : isSaleAndRent ? `${t('sale')} / ${t('rent')}`.toUpperCase() : property.operation === "Venta" ? t('sale').toUpperCase() : t('rent').toUpperCase()}
             </span>
           </div>
 
