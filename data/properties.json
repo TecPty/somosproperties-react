@@ -645,8 +645,8 @@
         "/images/properties/the-towers-business-plaza/property-242/foto-7.webp",
         "/images/properties/the-towers-business-plaza/property-242/foto-8.webp",
         "/images/properties/the-towers-business-plaza/property-242/foto-9.webp",
-        "/images/properties/the-towers-business-plaza/property-242/foto-10.webp",
-        "/images/properties/the-towers-business-plaza/property-242/foto-11.webp",
+        "/images/properties/the-towers-business-plaza/property-242/local-10.webp",
+        "/images/properties/the-towers-business-plaza/property-242/local-11.webp",
         "/images/properties/the-towers-business-plaza/local-1a-nivel-1/local-1a-interior-01.webp"
       ],
       "planos": [],
@@ -1531,7 +1531,7 @@
       "images": [
         "/images/properties/sunset-strip/hero/fachada-frontal-strip-mall.webp",
         "/images/properties/sunset-strip/hero/fachada-principal-via-israel.webp",
-        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista.webp",
+        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista-2.webp",
         "/images/properties/sunset-strip/exterior/fachada-costado-estacionamiento.webp",
         "/images/properties/sunset-strip/exterior/acceso-principal-estacionamiento.webp",
         "/images/properties/sunset-strip/exterior/avenida-bella-vista-skyline.webp",
@@ -2213,7 +2213,7 @@
       "images": [
         "/images/properties/sunset-strip/hero/fachada-principal-via-israel.webp",
         "/images/properties/sunset-strip/hero/fachada-frontal-strip-mall.webp",
-        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista.webp",
+        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista-2.webp",
         "/images/properties/sunset-strip/gallery/lobby-vidrio-acceso-locales.webp",
         "/images/properties/sunset-strip/gallery/escaleras-electricas-lobby.webp",
         "/images/properties/sunset-strip/gallery/pasillo-comercial-interior.webp",
@@ -2260,7 +2260,7 @@
       "images": [
         "/images/properties/sunset-strip/hero/fachada-principal-via-israel.webp",
         "/images/properties/sunset-strip/hero/fachada-frontal-strip-mall.webp",
-        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista.webp",
+        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista-2.webp",
         "/images/properties/sunset-strip/gallery/lobby-vidrio-acceso-locales.webp",
         "/images/properties/sunset-strip/gallery/escaleras-electricas-lobby.webp",
         "/images/properties/sunset-strip/gallery/pasillo-comercial-interior.webp",
@@ -2443,7 +2443,7 @@
       "images": [
         "/images/properties/sunset-strip/hero/fachada-principal-via-israel.webp",
         "/images/properties/sunset-strip/hero/fachada-frontal-strip-mall.webp",
-        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista.webp",
+        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista-2.webp",
         "/images/properties/sunset-strip/gallery/lobby-vidrio-acceso-locales.webp",
         "/images/properties/sunset-strip/gallery/escaleras-electricas-lobby.webp",
         "/images/properties/sunset-strip/gallery/pasillo-comercial-interior.webp",
@@ -7253,7 +7253,7 @@
       "images": [
         "/images/properties/sunset-strip/hero/fachada-principal-via-israel.webp",
         "/images/properties/sunset-strip/hero/fachada-frontal-strip-mall.webp",
-        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista.webp",
+        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista-2.webp",
         "/images/properties/sunset-strip/gallery/lobby-vidrio-acceso-locales.webp",
         "/images/properties/sunset-strip/gallery/escaleras-electricas-lobby.webp",
         "/images/properties/sunset-strip/gallery/pasillo-comercial-interior.webp",
@@ -7302,7 +7302,7 @@
       "images": [
         "/images/properties/sunset-strip/hero/fachada-principal-via-israel.webp",
         "/images/properties/sunset-strip/hero/fachada-frontal-strip-mall.webp",
-        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista.webp",
+        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista-2.webp",
         "/images/properties/sunset-strip/gallery/lobby-vidrio-acceso-locales.webp",
         "/images/properties/sunset-strip/gallery/escaleras-electricas-lobby.webp",
         "/images/properties/sunset-strip/gallery/pasillo-comercial-interior.webp",
@@ -7351,7 +7351,7 @@
       "images": [
         "/images/properties/sunset-strip/hero/fachada-principal-via-israel.webp",
         "/images/properties/sunset-strip/hero/fachada-frontal-strip-mall.webp",
-        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista.webp",
+        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista-2.webp",
         "/images/properties/sunset-strip/gallery/lobby-vidrio-acceso-locales.webp",
         "/images/properties/sunset-strip/gallery/escaleras-electricas-lobby.webp",
         "/images/properties/sunset-strip/gallery/pasillo-comercial-interior.webp",
@@ -7400,7 +7400,7 @@
       "images": [
         "/images/properties/sunset-strip/hero/fachada-principal-via-israel.webp",
         "/images/properties/sunset-strip/hero/fachada-frontal-strip-mall.webp",
-        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista.webp",
+        "/images/properties/sunset-strip/hero/fachada-torre-bella-vista-2.webp",
         "/images/properties/sunset-strip/gallery/lobby-vidrio-acceso-locales.webp",
         "/images/properties/sunset-strip/gallery/escaleras-electricas-lobby.webp",
         "/images/properties/sunset-strip/gallery/pasillo-comercial-interior.webp",
@@ -9048,7 +9048,7 @@
         "/images/properties/terreno-rm2-c3-el-ingenio-ciudad-panama/foto-3.webp"
       ],
       "planos": [],
-      "thumbnail": "/images/properties/terreno-rm2-c3-el-igenio-ciudad-panama/foto-1.webp",
+      "thumbnail": "/images/properties/terreno-rm2-c3-el-ingenio-ciudad-panama/foto-1.webp",
       "video": {
         "es": {
           "src": "/videos/propiedades/el-ingenio/P2012-EL-INGENIO-WEB.mp4",

@@ -89,7 +89,7 @@ export const PROPERTY_PROMOTIONS: Promotion[] = [
     description: 'Promoción exclusiva en Balboa Boutique. Consulta condiciones.',
     type: 'property-specific',
     images: {
-      desktop: '/images/properties/balboa-boutique/promotional/modal-balboa-desktop.webp',
+      desktop: '/images/properties/balboa-boutique/promotional/modal-balboa-escritorio.webp',
       mobile: '/images/properties/balboa-boutique/promotional/modal-balboa-mobile.webp',
       thumbnail: '/images/properties/balboa-boutique/promotional/thumbnail-balboa.webp',
     },
