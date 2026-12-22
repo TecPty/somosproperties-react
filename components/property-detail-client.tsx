@@ -399,7 +399,7 @@ export default function PropertyDetailClient({ property, similarProperties, prom
                       property.operation === "Venta" ? "bg-[#28a745]" : "bg-[#3898EC]"
                     }`}
                   >
-                    {property.rentToOwn ? tCommon('rentToOwn').toUpperCase() : property.operation === "Venta/Alquiler" ? `${tCommon('sale')} / ${tCommon('rent')}`.toUpperCase() : property.operation === "Venta" ? tCommon('sale').toUpperCase() : tCommon('rent').toUpperCase()}
+                    {property.directSale ? tCommon('directSale').toUpperCase() : property.rentToOwn ? tCommon('rentToOwn').toUpperCase() : property.operation === "Venta/Alquiler" ? `${tCommon('sale')} / ${tCommon('rent')}`.toUpperCase() : property.operation === "Venta" ? tCommon('sale').toUpperCase() : tCommon('rent').toUpperCase()}
                   </span>
                   <span className="px-3 py-1 rounded text-xs font-semibold bg-[#f3f3f3] text-[#333333]">
                     {property.type}

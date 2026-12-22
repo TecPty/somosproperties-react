@@ -137,6 +137,7 @@
     "perMonth": "/month",
     "sale": "Sale",
     "rent": "Rent",
+    "directSale": "Direct sale",
     "rentToOwn": "Rent with option to buy",
     "bedrooms": "bedrooms",
     "bathrooms": "bathrooms",

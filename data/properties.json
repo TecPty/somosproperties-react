@@ -9575,8 +9575,8 @@
         "/images/properties/marbella/torre-marbella-14a-41.webp"
       ],
       "thumbnail": "/images/properties/marbella/torre-marbella-14a-thumbnail.webp",
-      "description": "Apartamento 14A en PH Torre Marbella, ubicado en Marbella, Ciudad de Panamá. Cuenta con 187.15 m² de área cerrada, 3 recámaras y 4.5 baños. Disfruta de vista al mar, amplia sala-comedor, cocina cerrada, lavandería y walk-in closet en la recámara principal. También incluye cuarto y baño de servicio, baño de visita, 2 estacionamientos y 1 depósito. Precio de venta: $300,000 negociable. Mantenimiento mensual: $325.",
-      "description_en": "Apartment 14A at PH Torre Marbella, located in Marbella, Panama City. The apartment offers 187.15 m² of enclosed area, 3 bedrooms and 4.5 bathrooms. It features ocean views, a spacious living and dining area, closed kitchen, laundry area and a walk-in closet in the primary bedroom. It also includes a maid's room with bathroom, guest bathroom, 2 parking spaces and 1 storage unit. Sale price: $300,000, negotiable. Monthly HOA fee: $325.",
+      "description": "Venta directa. Apartamento 14A en PH Torre Marbella, ubicado en Marbella, Ciudad de Panamá. Cuenta con 187.15 m² de área cerrada, 3 recámaras y 4.5 baños. Disfruta de vista al mar, amplia sala-comedor, cocina cerrada, lavandería y walk-in closet en la recámara principal. También incluye cuarto y baño de servicio, baño de visita, 2 estacionamientos y 1 depósito. Precio de venta: $300,000 negociable. Mantenimiento mensual: $325.",
+      "description_en": "Direct sale. Apartment 14A at PH Torre Marbella, located in Marbella, Panama City. The apartment offers 187.15 m² of enclosed area, 3 bedrooms and 4.5 bathrooms. It features ocean views, a spacious living and dining area, closed kitchen, laundry area and a walk-in closet in the primary bedroom. It also includes a maid's room with bathroom, guest bathroom, 2 parking spaces and 1 storage unit. Sale price: $300,000, negotiable. Monthly HOA fee: $325.",
       "amenities": [
         "Vista al mar",
         "Walk-in closet",
@@ -9588,6 +9588,7 @@
         "Piscina"
       ],
       "highlights": [
+        "Venta directa",
         "Precio de venta: $300,000 negociable",
         "187.15 m² de área cerrada",
         "Vista al mar",
@@ -9600,7 +9601,8 @@
         "2 estacionamientos",
         "1 depósito",
         "Mantenimiento $325/mes"
-      ]
+      ],
+      "directSale": true
     },
     {
       "id": 2022,

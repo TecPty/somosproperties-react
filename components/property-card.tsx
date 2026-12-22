@@ -97,7 +97,7 @@ export default function PropertyCard({ property }: PropertyCardProps) {
             <span className={`inline-block leading-tight px-2 sm:px-2.5 py-1 rounded-md text-[10px] sm:text-xs font-bold text-white shadow-sm tracking-wide ${
               property.operation === "Venta" ? "bg-[#28a745]" : "bg-[#3898EC]"
             }`}>
-              {property.rentToOwn ? t('rentToOwn').toUpperCase() : isSaleAndRent ? `${t('sale')} / ${t('rent')}`.toUpperCase() : property.operation === "Venta" ? t('sale').toUpperCase() : t('rent').toUpperCase()}
+              {property.directSale ? t('directSale').toUpperCase() : property.rentToOwn ? t('rentToOwn').toUpperCase() : isSaleAndRent ? `${t('sale')} / ${t('rent')}`.toUpperCase() : property.operation === "Venta" ? t('sale').toUpperCase() : t('rent').toUpperCase()}
             </span>
           </div>
 

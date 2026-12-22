@@ -4,6 +4,7 @@ export interface Property {
   type: "Apartamento" | "Bodega" | "Casa" | "Local" | "Local Comercial" | "Oficina" | "Terreno" | "Villa"
   category: "Residencial" | "Comercial"
   operation: "Venta" | "Alquiler" | "Venta/Alquiler"
+  directSale?: boolean // Venta directa
   rentToOwn?: boolean // Alquiler con opción a compra
   price: number
   pricePerMonth: number | null
