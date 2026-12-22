@@ -26,6 +26,10 @@ export default function PropertyCard({ property }: PropertyCardProps) {
     property.operation === "Venta"
       ? (property.price > 0 ? formatPrice(property.price) : t('priceOnRequest'))
       : ((property.pricePerMonth || 0) > 0 ? `${formatPrice(property.pricePerMonth || 0)}${property.pricePerMonthMax ? ` – ${formatPrice(property.pricePerMonthMax)}` : ""}${t('perMonth')}` : t('priceOnRequest'))
+  // Venta/Alquiler: se muestran ambos precios, no solo el alquiler.
+  const isSaleAndRent = property.operation === "Venta/Alquiler"
+  const salePrice = isSaleAndRent && property.price > 0 ? formatPrice(property.price) : null
+  const hasRentPrice = (property.pricePerMonth || 0) > 0
   const isSold = property.status === "sold"
   const isRented = property.status === "rented"
   const isPremiumProperty = isPremium(property)
@@ -93,7 +97,7 @@ export default function PropertyCard({ property }: PropertyCardProps) {
             <span className={`px-2 sm:px-2.5 py-1 rounded-md text-[10px] sm:text-xs font-bold text-white shadow-sm tracking-wide ${
               property.operation === "Venta" ? "bg-[#28a745]" : "bg-[#3898EC]"
             }`}>
-              {property.operation === "Venta" ? t('sale').toUpperCase() : t('rent').toUpperCase()}
+              {isSaleAndRent ? `${t('sale')} / ${t('rent')}`.toUpperCase() : property.operation === "Venta" ? t('sale').toUpperCase() : t('rent').toUpperCase()}
             </span>
           </div>
 
@@ -121,7 +125,12 @@ export default function PropertyCard({ property }: PropertyCardProps) {
         <div className="flex flex-col sm:flex-row sm:items-baseline sm:justify-between mb-2 gap-1 sm:gap-2">
           <p className="text-sm sm:text-2xl font-bold leading-tight text-[#3898EC] break-words min-w-0">
             {shouldShowPrice
-              ? displayPrice
+              ? salePrice
+                ? <>
+                    <span className="block">{salePrice}</span>
+                    {hasRentPrice && <span className="block text-xs sm:text-base font-semibold">{displayPrice}</span>}
+                  </>
+                : displayPrice
               : isRented
                 ? t('rented').toUpperCase()
                 : isSold

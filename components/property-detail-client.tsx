@@ -74,6 +74,11 @@ export default function PropertyDetailClient({ property, similarProperties, prom
       return property.price > 0 ? formatPrice(property.price) : tCommon('priceOnRequest')
     }
     const monthly = property.pricePerMonth || 0
+    // Venta/Alquiler: se muestran ambos precios, no solo el alquiler.
+    if (property.operation === "Venta/Alquiler" && property.price > 0) {
+      const sale = formatPrice(property.price)
+      return monthly > 0 ? `${sale} · ${formatPrice(monthly)}${tCommon('perMonth')}` : sale
+    }
     return monthly > 0
       ? `${formatPrice(monthly)}${property.pricePerMonthMax ? ` – ${formatPrice(property.pricePerMonthMax)}` : ""}${tCommon('perMonth')}`
       : tCommon('priceOnRequest')
@@ -394,7 +399,7 @@ export default function PropertyDetailClient({ property, similarProperties, prom
                       property.operation === "Venta" ? "bg-[#28a745]" : "bg-[#3898EC]"
                     }`}
                   >
-                    {property.operation === "Venta" ? tCommon('sale').toUpperCase() : tCommon('rent').toUpperCase()}
+                    {property.operation === "Venta/Alquiler" ? `${tCommon('sale')} / ${tCommon('rent')}`.toUpperCase() : property.operation === "Venta" ? tCommon('sale').toUpperCase() : tCommon('rent').toUpperCase()}
                   </span>
                   <span className="px-3 py-1 rounded text-xs font-semibold bg-[#f3f3f3] text-[#333333]">
                     {property.type}

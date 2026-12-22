@@ -8,7 +8,7 @@
       "city": "Ciudad de Panamá",
       "district": "Punta Pacífica",
       "bedrooms": 3,
-      "bathrooms": 3,
+      "bathrooms": 3.5,
       "parkingSpots": 2,
       "builtYear": 2025,
       "planos": [
@@ -44,7 +44,7 @@
       "pricePerMonth": null,
       "featured": false,
       "status": "available",
-      "description": "Pacific Point Torre 400, apartamentos de lujo en Punta Pacífica. Unidades de planta generosa, vista al oceano, altura libre de 3m y acabados premium. Entrega estimada 2025.",
+      "description": "Pacific Point Torre 400, apartamentos de lujo en Punta Pacífica. Unidades de planta generosa, vista al oceano, altura libre de 3m y acabados premium. Entrega estimada 2025. El apartamento 10-C cuenta con 3 baños, baño de visitas, y cuarto y baño de empleada.",
       "amenities": [
         "Vista 180 al mar",
         "Altura libre 3m",
@@ -64,12 +64,13 @@
       "price": 1000000,
       "highlights": [
         "Modelo B Tipico 10-C: 378 m2",
+        "3 baños + baño de visitas + cuarto y baño de empleada",
         "Altura 3 m y vista al mar",
         "Club con infinity pool y canchas",
         "Seguridad 24/7 en Punta Pacífica"
       ],
       "minIncome": 3000,
-      "description_en": "Pacific Point Torre 400 — luxury apartments in Punta Pacífica. Generous floor plans, ocean views, 3 m ceiling height and premium finishes. Estimated delivery 2025."
+      "description_en": "Pacific Point Torre 400 — luxury apartments in Punta Pacífica. Generous floor plans, ocean views, 3 m ceiling height and premium finishes. Estimated delivery 2025. Apartment 10-C has 3 bathrooms, a guest powder room, and a maid's room with its own bathroom."
     },
     {
       "type": "Apartamento",
@@ -640,7 +641,10 @@
         "/images/properties/the-towers-business-plaza/property-242/foto-6.webp",
         "/images/properties/the-towers-business-plaza/property-242/foto-7.webp",
         "/images/properties/the-towers-business-plaza/property-242/foto-8.webp",
-        "/images/properties/the-towers-business-plaza/property-242/foto-9.webp"
+        "/images/properties/the-towers-business-plaza/property-242/foto-9.webp",
+        "/images/properties/the-towers-business-plaza/property-242/foto-10.webp",
+        "/images/properties/the-towers-business-plaza/property-242/foto-11.webp",
+        "/images/properties/the-towers-business-plaza/local-1a-nivel-1/local-1a-interior-01.webp"
       ],
       "planos": [],
       "description": "Local en Planta Baja frente a Calle 50, The Towers Business Plaza. Total 206.56 m² (Mezzanine 87.90 m² + Planta baja 118.66 m²). Alquiler: $4,000/mes + depósito $3,772. Mantenimiento $465/mes ($2.25/m²). 6 estacionamientos incluidos. Ubicación estratégica con alto tráfico vehicular.",
@@ -967,34 +971,35 @@
     },
     {
       "id": 26,
-      "title": "The Towers Business Plaza - División Local 2-A (171 m²)",
+      "title": "The Towers Business Plaza - División Local 2-A (139.50 m²)",
       "slug": "the-towers-business-plaza-local-2a-nivel-2",
       "type": "Local",
       "category": "Comercial",
       "operation": "Venta/Alquiler",
-      "price": 397500,
-      "pricePerMonth": 2745,
+      "price": 0,
+      "pricePerMonth": null,
       "location": "Calle 50, Ciudad de Panamá",
       "city": "Ciudad de Panamá",
       "district": "San Francisco",
       "bedrooms": 0,
       "bathrooms": 1,
       "parkingSpots": 6,
-      "area": 171,
+      "area": 139.5,
       "builtYear": 2024,
       "image": "/images/properties/the-towers-business-plaza/property-026/5.webp",
       "images": [
         "/images/properties/the-towers-business-plaza/property-026/5.webp",
         "/images/properties/the-towers-business-plaza/property-026/6.webp",
-        "/images/properties/the-towers-business-plaza/property-026/7.webp"
+        "/images/properties/the-towers-business-plaza/property-026/7.webp",
+        "/images/properties/the-towers-business-plaza/local-1a-nivel-1/local-1a-interior-01.webp"
       ],
       "planos": [],
-      "description": "División del Local 2-A, The Towers Business Plaza, Calle 50. 171 m². Venta: $397,500 | Alquiler: $2,745/mes + depósito $2,565. Mantenimiento $396/mes ($2.25/m²). 6 estacionamientos. También disponible combinado con la división de 181 m² como Local Completo (352 m²): Venta $760,000 | Alquiler $5,650/mes + depósito $5,280 | Mantenimiento $792/mes.",
+      "description": "División del Local 2-A, The Towers Business Plaza, Calle 50. 139.50 m². Disponible para venta o alquiler. Consulte el precio con nuestro equipo.",
       "amenities": [
         "Local Comercial en Venta/Alquiler",
         "División Local 2-A",
         "Calle 50",
-        "171 m²",
+        "139.50 m²",
         "Ubicación Estratégica",
         "Alto Tráfico Vehicular",
         "Ideal para Negocio",
@@ -1004,12 +1009,11 @@
       "featured": true,
       "status": "available",
       "highlights": [
-        "171 m² - División Local 2-A",
-        "Venta: $397,500 | Alquiler: $2,745/mes",
-        "Mantenimiento: $396/mes",
-        "Combinable con la división de 181 m² (Local Completo 352 m²)"
+        "139.50 m² - División Local 2-A",
+        "Disponible para venta o alquiler",
+        "Ubicación en Calle 50"
       ],
-      "description_en": "Division of Unit 2-A, The Towers Business Plaza, Calle 50. 171 m². Sale: $397,500 | Rent: $2,745/month + deposit $2,565. HOA $396/month. 6 parking spots. Also available combined with the 181 m² division as a Full Unit (352 m²): Sale $760,000 | Rent $5,650/month + deposit $5,280 | HOA $792/month."
+      "description_en": "Division of Unit 2-A, The Towers Business Plaza, Calle 50. 139.50 m². Available for sale or rent. Contact our team for pricing."
     },
     {
       "id": 268,
@@ -1032,7 +1036,7 @@
         "/images/properties/the-towers-business-plaza/local-1a-nivel-1/local-1a-interior-01.webp"
       ],
       "planos": [],
-      "description": "División del Local 2-A, The Towers Business Plaza, San Francisco. 181 m². Venta: $397,500 | Alquiler: $2,905/mes + depósito $2,715. Mantenimiento $396/mes ($2.25/m²). 6 estacionamientos. También disponible combinado con la división de 171 m² como Local Completo (352 m²): Venta $760,000 | Alquiler $5,650/mes + depósito $5,280 | Mantenimiento $792/mes.",
+      "description": "División del Local 2-A, The Towers Business Plaza, San Francisco. 181 m². Venta: $397,500 | Alquiler: $2,905/mes + depósito $2,715. Mantenimiento $396/mes ($2.25/m²). 6 estacionamientos.",
       "amenities": [
         "Sistema de aire por ducto central",
         "4 niveles de estacionamientos",
@@ -1047,12 +1051,11 @@
       "highlights": [
         "181 m² - División Local 2-A",
         "Venta: $397,500 | Alquiler: $2,905/mes",
-        "Mantenimiento: $396/mes",
-        "Combinable con la división de 171 m² (Local Completo 352 m²)"
+        "Mantenimiento: $396/mes"
       ],
       "hidden": false,
       "slug": "the-towers-business-plaza-division-local-2a-181",
-      "description_en": "Division of Unit 2-A, The Towers Business Plaza, San Francisco. 181 m². Sale: $397,500 | Rent: $2,905/month + deposit $2,715. HOA $396/month. 6 parking spots. Also available combined with the 171 m² division as a Full Unit (352 m²): Sale $760,000 | Rent $5,650/month + deposit $5,280 | HOA $792/month."
+      "description_en": "Division of Unit 2-A, The Towers Business Plaza, San Francisco. 181 m². Sale: $397,500 | Rent: $2,905/month + deposit $2,715. HOA $396/month. 6 parking spots."
     },
     {
       "id": 269,
@@ -1172,7 +1175,16 @@
         "/images/properties/the-towers-residences/units/245/laundry.webp",
         "/images/properties/the-towers-residences/units/245/room.webp",
         "/images/properties/the-towers-residences/units/245/sala-1.webp",
-        "/images/properties/the-towers-residences/units/245/terraza.webp"
+        "/images/properties/the-towers-residences/units/245/terraza.webp",
+        "/images/properties/the-towers-residences/amenities/lobby-1.webp",
+        "/images/properties/the-towers-residences/amenities/lobby-2.webp",
+        "/images/properties/the-towers-residences/amenities/lobby-3.webp",
+        "/images/properties/the-towers-residences/amenities/piscina.webp",
+        "/images/properties/the-towers-residences/amenities/gimnasio.webp",
+        "/images/properties/the-towers-residences/amenities/salon-eventos.webp",
+        "/images/properties/the-towers-residences/amenities/sala-juegos.webp",
+        "/images/properties/the-towers-residences/amenities/area-social-ping-pong.webp",
+        "/images/properties/the-towers-residences/amenities/parque-infantil.webp"
       ],
       "planos": [],
       "description": "The Towers Residences - Apartamento 31 B en Torre 100, el penÚltimo piso con 272.50 m² de lujo absoluto.\n\n Características Premium:\n• 3 recámaras tipo suite\n• 4 baños de diseño italiano\n• Sala-comedor con vista 360Â°\n• Cocina europea integrada\n• Walk-in closet en recámara principal\n• Área de TV/Estudio\n• Terraza techada\n• 2 estacionamientos VIP\n• Bodega privada\n\n Proyecto The Towers Residences:\nDos edificios conectados por un área social Única, con gimnasio, piscina infinita, canchas deportivas y salón de eventos.\n\nDiseñado con materiales de primera calidad y estilo contemporáneo para familias que buscan exclusividad.\n\n San Francisco - La Mejor Ubicación:\n• Piso 31 con vistas impresionantes\n• Cerca de todo lo que necesitas\n• Zona de alta valorización\n• Seguridad y privacidad\n\n Precio: $480,000 (negociable)\n Mantenimiento: $498.10/mes",
@@ -1228,7 +1240,16 @@
         "/images/properties/the-towers-residences/units/29/kitchen.webp",
         "/images/properties/the-towers-residences/units/29/room.webp",
         "/images/properties/the-towers-residences/units/29/room-1.webp",
-        "/images/properties/the-towers-residences/units/29/room-2.webp"
+        "/images/properties/the-towers-residences/units/29/room-2.webp",
+        "/images/properties/the-towers-residences/amenities/lobby-1.webp",
+        "/images/properties/the-towers-residences/amenities/lobby-2.webp",
+        "/images/properties/the-towers-residences/amenities/lobby-3.webp",
+        "/images/properties/the-towers-residences/amenities/piscina.webp",
+        "/images/properties/the-towers-residences/amenities/gimnasio.webp",
+        "/images/properties/the-towers-residences/amenities/salon-eventos.webp",
+        "/images/properties/the-towers-residences/amenities/sala-juegos.webp",
+        "/images/properties/the-towers-residences/amenities/area-social-ping-pong.webp",
+        "/images/properties/the-towers-residences/amenities/parque-infantil.webp"
       ],
       "planos": [],
       "description": "The Towers Residences - Apartamento 28 B en Torre 100, un espacio de 272.50 m² diseñado para el máximo confort y elegancia.\n\n Características del Apartamento:\n• 3 amplias recámaras con closets walk-in\n• 4 baños de lujo con acabados importados\n• Sala-comedor de concepto abierto\n• Cocina gourmet con barra americana\n• Área de estar familiar\n• Balcón con vista espectacular\n• 2 estacionamientos\n• Cuarto de servicio con baño\n\n Exclusividad y Diseño:\nProyecto de dos edificios conectados por áreas sociales de primer nivel, con materiales de alta calidad y estilo moderno contemporáneo.\n\n San Francisco Premium:\n• Mejor zona residencial de la ciudad\n• Walking distance a Multiplaza Pacific\n• Cerca de colegios internacionales\n• Fácil acceso a Cinta Costera\n\n Precio: $500,000\n Mantenimiento: $4,981/mes",
@@ -1286,7 +1307,16 @@
         "/images/properties/the-towers-residences/units/30/laundry.webp",
         "/images/properties/the-towers-residences/units/30/room.webp",
         "/images/properties/the-towers-residences/units/30/sala.webp",
-        "/images/properties/the-towers-residences/units/30/terraza.webp"
+        "/images/properties/the-towers-residences/units/30/terraza.webp",
+        "/images/properties/the-towers-residences/amenities/lobby-1.webp",
+        "/images/properties/the-towers-residences/amenities/lobby-2.webp",
+        "/images/properties/the-towers-residences/amenities/lobby-3.webp",
+        "/images/properties/the-towers-residences/amenities/piscina.webp",
+        "/images/properties/the-towers-residences/amenities/gimnasio.webp",
+        "/images/properties/the-towers-residences/amenities/salon-eventos.webp",
+        "/images/properties/the-towers-residences/amenities/sala-juegos.webp",
+        "/images/properties/the-towers-residences/amenities/area-social-ping-pong.webp",
+        "/images/properties/the-towers-residences/amenities/parque-infantil.webp"
       ],
       "planos": [],
       "description": "Elegancia y sofisticación en una de las direcciones más exclusivas de San Francisco. El Apartamento 29 B en The Towers Residences ofrece 272.50 m² diseñados con acabados de lujo, concebidos para quienes exigen lo mejor en cada detalle de su vida cotidiana.\n\nCaracterísticas Principales:\n• 3 recámaras master con baño privado y acabados premium importados.\n• Sala de estar con doble altura, generando una atmósfera de amplitud y luminosidad excepcionales.\n• Cocina italiana de última generación con isla central y family room integrado.\n• Terraza privada con vistas panorámicas al skyline de la ciudad.\n• 2 estacionamientos y depósito privado incluidos.\n\nThe Towers Residences:\nProyecto icónico de dos torres unidas por un club social privado con piscina infinita, gimnasio de alto rendimiento, canchas deportivas profesionales y conserjería 24/7. Diseño contemporáneo con materiales importados de la más alta calidad.\n\nUbicación Premium:\nSituado en San Francisco, el epicentro financiero y gastronómico de la ciudad, con acceso inmediato a bancos, corporativos internacionales y los principales centros comerciales.\n\nPrecio: $480,000\nMantenimiento mensual: $498.10",
@@ -6395,7 +6425,7 @@
       "title": "The Towers Residences - Apto. 23 C Torre 100 (Alquilado hasta 2027)",
       "type": "Apartamento",
       "category": "Residencial",
-      "operation": "Venta",
+      "operation": "Venta/Alquiler",
       "price": 400000,
       "pricePerMonth": null,
       "location": "San Francisco, Ciudad de Panamá",
@@ -6406,35 +6436,20 @@
       "parkingSpots": 2,
       "area": 188.26,
       "builtYear": 2024,
-      "image": "/images/properties/the-towers-residences/exterior/balcon-vista-panoramica.webp",
+      "image": "/images/properties/the-towers-residences/amenities/lobby-1.webp",
       "images": [
-        "/images/properties/the-towers-residences/exterior/balcon-vista-panoramica.webp",
-        "/images/properties/the-towers-residences/exterior/vista-ciudad.webp",
-        "/images/properties/the-towers-residences/exterior/vista-ciudad-1.webp",
-        "/images/properties/the-towers-residences/exterior/vista-ciudad-2.webp",
-        "/images/properties/the-towers-residences/gallery/sala-principal.webp",
-        "/images/properties/the-towers-residences/gallery/sala-comedor-lujo.webp",
-        "/images/properties/the-towers-residences/gallery/sala-comedor-lujo-1.webp",
-        "/images/properties/the-towers-residences/gallery/sala-comedor-elegante.webp",
-        "/images/properties/the-towers-residences/gallery/sala-estar.webp",
-        "/images/properties/the-towers-residences/gallery/sala-estar-1.webp",
-        "/images/properties/the-towers-residences/gallery/cocina-moderna.webp",
-        "/images/properties/the-towers-residences/gallery/cocina-moderna-1.webp",
-        "/images/properties/the-towers-residences/gallery/cocina-detalle.webp",
-        "/images/properties/the-towers-residences/gallery/bar-cocina.webp",
-        "/images/properties/the-towers-residences/gallery/dormitorio-principal-1.webp",
-        "/images/properties/the-towers-residences/gallery/dormitorio-principal-2.webp",
-        "/images/properties/the-towers-residences/gallery/dormitorio-principal-3.webp",
-        "/images/properties/the-towers-residences/gallery/dormitorio-secundario-1.webp",
-        "/images/properties/the-towers-residences/gallery/dormitorio-secundario-2.webp",
-        "/images/properties/the-towers-residences/gallery/dormitorio-secundario-3.webp",
-        "/images/properties/the-towers-residences/gallery/dormitorio-doble.webp",
-        "/images/properties/the-towers-residences/gallery/bano-principal.webp",
-        "/images/properties/the-towers-residences/gallery/bano-principal-ducha.webp",
-        "/images/properties/the-towers-residences/gallery/bano-moderno.webp"
+        "/images/properties/the-towers-residences/amenities/lobby-1.webp",
+        "/images/properties/the-towers-residences/amenities/lobby-2.webp",
+        "/images/properties/the-towers-residences/amenities/lobby-3.webp",
+        "/images/properties/the-towers-residences/amenities/piscina.webp",
+        "/images/properties/the-towers-residences/amenities/gimnasio.webp",
+        "/images/properties/the-towers-residences/amenities/salon-eventos.webp",
+        "/images/properties/the-towers-residences/amenities/sala-juegos.webp",
+        "/images/properties/the-towers-residences/amenities/area-social-ping-pong.webp",
+        "/images/properties/the-towers-residences/amenities/parque-infantil.webp"
       ],
       "planos": [],
-      "description": "The Towers Residences - Apartamento 23 C en Torre 100, 188.26 m². Actualmente alquilado hasta 2027. Precio de venta $400,000. Mantenimiento mensual $375.52.",
+      "description": "The Towers Residences - Apartamento 23 C en Torre 100, 188.26 m². Incluye depósito. Precio de venta $400,000 (negociable). También disponible en alquiler con promesa de compraventa, con abonos a la compra. Actualmente alquilado hasta 2027. Mantenimiento mensual $375.52. Fotos del lobby y las áreas sociales del edificio.",
       "amenities": [
         "Cancha de tenis profesional",
         "Piscina moderna efecto infinito",
@@ -6444,12 +6459,14 @@
       "featured": false,
       "status": "available",
       "highlights": [
-        "188 m² en Torre 100",
-        "Precio $400,000",
+        "188.26 m² en Torre 100",
+        "Precio $400,000 (negociable)",
+        "Alquiler con promesa de compraventa",
+        "Incluye depósito",
         "Alquilado hasta 2027"
       ],
       "slug": "the-tower-residences-apto-c-torre-00-alquilado-hasta-0",
-      "description_en": "The Towers Residences — Apartment 23 C in Tower 100, 188.26 m². Currently rented until 2027. Sale price $400,000. Monthly HOA $375.52.",
+      "description_en": "The Towers Residences — Apartment 23 C in Tower 100, 188.26 m². Storage unit included. Sale price $400,000 (negotiable). Also available as a rental with a purchase agreement, with payments credited toward the purchase. Currently rented until 2027. Monthly HOA $375.52. Photos show the building lobby and social areas.",
       "hoa": 375.52
     },
     {
@@ -9352,7 +9369,8 @@
       "images": [
         "/images/properties/the-towers-business-plaza/property-2020/foto-1.webp",
         "/images/properties/the-towers-business-plaza/property-2020/foto-2.webp",
-        "/images/properties/the-towers-business-plaza/property-2020/foto-3.webp"
+        "/images/properties/the-towers-business-plaza/property-2020/foto-3.webp",
+        "/images/properties/the-towers-business-plaza/local-1a-nivel-1/local-1a-interior-01.webp"
       ],
       "planos": [],
       "description": "Local 1-A en Nivel 1 de The Towers Business Plaza, Calle 50. 425.78 m². Venta: $750,000 | Alquiler: $4,556/mes + depósito $4,258. Mantenimiento $958/mes. Edificio corporativo de 6 niveles con 4 niveles de estacionamientos, 14 puestos incluidos. Contrato mínimo 2 años con 2 meses de gracia para acondicionar.",
@@ -9409,7 +9427,8 @@
         "/images/properties/the-towers-business-plaza/property-2021/foto-3.webp",
         "/images/properties/the-towers-business-plaza/property-2021/foto-4.webp",
         "/images/properties/the-towers-business-plaza/property-2021/foto-5.webp",
-        "/images/properties/the-towers-business-plaza/property-2021/foto-6.webp"
+        "/images/properties/the-towers-business-plaza/property-2021/foto-6.webp",
+        "/images/properties/the-towers-business-plaza/local-1a-nivel-1/local-1a-interior-01.webp"
       ],
       "planos": [],
       "description": "Local 4-A en Nivel 4 de The Towers Business Plaza, Calle 50. 425.78 m². Venta: $750,000 | Alquiler: $4,556/mes + depósito $4,258. Mantenimiento $958/mes. Edificio corporativo de 6 niveles con 4 niveles de estacionamientos, 14 puestos incluidos. Contrato mínimo 2 años con 2 meses de gracia para acondicionar.",
