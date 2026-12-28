@@ -12,7 +12,8 @@ import PropertySearchInput from "@/components/property-search-input"
 import { usePropertySearchBridge } from "@/components/property-search-bridge"
 import { NavidadLights } from "@/components/navidad"
 
-export type NavChild = { href: string; label: string }
+/** noTranslate: nombre propio que el traductor del navegador no debe traducir. */
+export type NavChild = { href: string; label: string; noTranslate?: boolean }
 export type NavLink = { href: string; label: string; children?: NavChild[] }
 
 const CHEVRON = (
@@ -121,6 +122,7 @@ function NavDropdown({
               <Link
                 key={child.href}
                 href={child.href}
+                translate={child.noTranslate ? "no" : undefined}
                 role="menuitem"
                 onClick={() => setOpenMenu(null)}
                 className="block rounded-lg px-3 py-2 text-sm text-[#222222] hover:bg-[#f2f6fb] hover:text-[#3898EC] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3898EC]"
@@ -334,7 +336,7 @@ export default function Navbar() {
         { href: `/${locale}/residenciales?search=Kings%20Park`, label: "Kings Park" },
         { href: `/${locale}/residenciales?search=Marbella`, label: "Marbella" },
         { href: `/${locale}/residenciales?search=Praderas%20de%20Arraijan`, label: "Praderas de Arraijan" },
-        { href: `/${locale}/residenciales?search=The%20Tower%20residences`, label: "The Tower residences" },
+        { href: `/${locale}/residenciales?search=The%20Towers%20Residences`, label: "The Towers Residences", noTranslate: true },
         { href: `/${locale}/residenciales?search=Playa%20Escondida`, label: "Playa Escondida" },
         { href: `/${locale}/residenciales?search=New%20West`, label: "New West" },
       ],

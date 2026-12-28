@@ -222,6 +222,7 @@ export default function MobileNavDrawer({
                           <Link
                             key={child.href}
                             href={child.href}
+                            translate={child.noTranslate ? "no" : undefined}
                             onClick={onClose}
                             className="flex min-h-[36px] items-center rounded-lg px-2 py-1.5 text-[13px] leading-snug text-[#555555] hover:bg-[#f2f6fb] hover:text-[#3898EC] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#3898EC]"
                           >
