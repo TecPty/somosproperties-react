@@ -338,7 +338,7 @@ export default function Navbar() {
         { href: `/${locale}/residenciales?search=Praderas%20de%20Arraijan`, label: "Praderas de Arraijan" },
         { href: `/${locale}/residenciales?search=The%20Towers%20Residences`, label: "The Towers Residences", noTranslate: true },
         { href: `/${locale}/residenciales?search=Playa%20Escondida`, label: "Playa Escondida" },
-        { href: `/${locale}/residenciales?search=New%20West`, label: "New West" },
+        { href: `/${locale}/residenciales?search=New%20West`, label: "New West", noTranslate: true },
       ],
     },
     { href: `/${locale}/nosotros`, label: t('about') },

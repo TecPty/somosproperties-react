@@ -103,25 +103,4 @@ export const PROPERTY_PROMOTIONS: Promotion[] = [
       showOncePerSession: true,
     },
   },
-  {
-    id: 'playa-escondida-info',
-    propertyId: 164, // ID real de Playa Escondida
-    title: 'Playa Escondida: Oferta especial',
-    description: 'Vive frente al mar con beneficios únicos. Consulta detalles.',
-    type: 'property-specific',
-    images: {
-      desktop: '/images/properties/playa-escondida/promotional/modal-playa-desktop.webp',
-      mobile: '/images/properties/playa-escondida/promotional/modal-playa-mobile.webp',
-      thumbnail: '/images/properties/playa-escondida/promotional/thumbnail-playa.webp',
-    },
-    propertySlug: 'playa-escondida',
-    autoOpen: true,
-    priority: 7,
-    validFrom: '2026-01-01T00:00:00.000Z', 
-    validUntil: '2026-12-31T23:59:59.999Z',
-    config: {
-      showDelayMs: 30000,
-      showOncePerSession: true,
-    },
-  },
 ]
