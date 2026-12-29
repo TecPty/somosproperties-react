@@ -306,7 +306,7 @@ export default function Navbar() {
         { href: `/${locale}/comerciales?search=Boulevard%20Plaza%20Costa%20Verde`, label: "Boulevard Plaza Costa Verde" },
         { href: `/${locale}/comerciales?search=Terrazas%20de%20Coronado`, label: "Terrazas de Coronado" },
         { href: `/${locale}/comerciales?search=Azuero%20Terminal`, label: "Azuero Terminal Plaza, Chitré" },
-        { href: `/${locale}/comerciales?search=Local%20Cativ%C3%A1%20Transistmica`, label: "Locales Cativá, Colón" },
+        { href: `/${locale}/comerciales?search=Plaza%20Cativ%C3%A1`, label: "Plaza Cativá, Colón" },
         { href: `/${locale}/comerciales?search=Plaza%20Vista%20Alegre`, label: "Plaza Vista Alegre, Arraiján" },
         { href: `/${locale}/comerciales?search=David%20Chiriqui`, label: "Locales David, Chiriquí" },
       ],
