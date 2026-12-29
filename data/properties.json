@@ -9091,7 +9091,7 @@
       "builtYear": null,
       "featured": false,
       "status": "available",
-      "hidden": false,
+      "hidden": true,
       "image": "/images/properties/locales-cativa-plaza-colon-transistmica/foto-1.webp",
       "images": [
         "/images/properties/locales-cativa-plaza-colon-transistmica/foto-1.webp",
@@ -9309,7 +9309,7 @@
     },
     {
       "id": 2018,
-      "hidden": false,
+      "hidden": true,
       "title": "Local Stand Alone con Autorapido - Cativá, Colón",
       "slug": "local-stand-alone-cativa-colon-339m2",
       "type": "Local Comercial",
