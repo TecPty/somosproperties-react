@@ -9227,7 +9227,7 @@
       "builtYear": null,
       "featured": false,
       "status": "available",
-      "hidden": false,
+      "hidden": true,
       "image": "/images/properties/terreno-residencial-cativa-colon-25503m2/foto-1.webp",
       "images": [
         "/images/properties/terreno-residencial-cativa-colon-25503m2/foto-1.webp",
@@ -9909,6 +9909,875 @@
       "amenities": [
         "Planta baja",
         "Fachada de vidrio"
+      ]
+    },
+    {
+      "id": 2031,
+      "title": "Plaza Vista Alegre - Local 1",
+      "slug": "plaza-vista-alegre-local-1",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 405,
+      "price": 0,
+      "pricePerMonth": 6075,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-1.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-1.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 1 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 405.00 m².\n\nAlquiler: $6,075.00 al mes ($15.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 1 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 405.00 m².\n\nRent: $6,075.00/month ($15.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "405.00 m²",
+        "Alquiler: $6,075.00 al mes ($15.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2032,
+      "title": "Plaza Vista Alegre - Local 4",
+      "slug": "plaza-vista-alegre-local-4",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 60,
+      "price": 0,
+      "pricePerMonth": 1680,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-4.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-4.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 4 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 60.00 m².\n\nAlquiler: $1,680.00 al mes ($28.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 4 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 60.00 m².\n\nRent: $1,680.00/month ($28.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "60.00 m²",
+        "Alquiler: $1,680.00 al mes ($28.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2033,
+      "title": "Plaza Vista Alegre - Local 5",
+      "slug": "plaza-vista-alegre-local-5",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 60,
+      "price": 0,
+      "pricePerMonth": 1680,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-5.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-5.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 5 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 60.00 m².\n\nAlquiler: $1,680.00 al mes ($28.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 5 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 60.00 m².\n\nRent: $1,680.00/month ($28.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "60.00 m²",
+        "Alquiler: $1,680.00 al mes ($28.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2034,
+      "title": "Plaza Vista Alegre - Local 6",
+      "slug": "plaza-vista-alegre-local-6",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 60,
+      "price": 0,
+      "pricePerMonth": 1680,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-6.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-6.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 6 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 60.00 m².\n\nAlquiler: $1,680.00 al mes ($28.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 6 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 60.00 m².\n\nRent: $1,680.00/month ($28.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "60.00 m²",
+        "Alquiler: $1,680.00 al mes ($28.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2035,
+      "title": "Plaza Vista Alegre - Local 7",
+      "slug": "plaza-vista-alegre-local-7",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 60,
+      "price": 0,
+      "pricePerMonth": 1680,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-7.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-7.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 7 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 60.00 m².\n\nAlquiler: $1,680.00 al mes ($28.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 7 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 60.00 m².\n\nRent: $1,680.00/month ($28.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "60.00 m²",
+        "Alquiler: $1,680.00 al mes ($28.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2036,
+      "title": "Plaza Vista Alegre - Local 15",
+      "slug": "plaza-vista-alegre-local-15",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 75,
+      "price": 0,
+      "pricePerMonth": 2250,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/local-15-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/local-15-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-15.webp",
+        "/images/properties/plaza-vista-alegre/local-15-2.webp",
+        "/images/properties/plaza-vista-alegre/fachada-1.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-15.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/local-15-1.webp",
+      "description": "Local comercial 15 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 75.00 m².\n\nAlquiler: $2,250.00 al mes ($30.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido.",
+      "description_en": "Commercial space 15 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 75.00 m².\n\nRent: $2,250.00/month ($30.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included.",
+      "highlights": [
+        "75.00 m²",
+        "Alquiler: $2,250.00 al mes ($30.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2037,
+      "title": "Plaza Vista Alegre - Local 16",
+      "slug": "plaza-vista-alegre-local-16",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 119.33,
+      "price": 0,
+      "pricePerMonth": 3579.9,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-16.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-16.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 16 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 119.33 m².\n\nAlquiler: $3,579.90 al mes ($30.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 16 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 119.33 m².\n\nRent: $3,579.90/month ($30.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "119.33 m²",
+        "Alquiler: $3,579.90 al mes ($30.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2038,
+      "title": "Plaza Vista Alegre - Local 17",
+      "slug": "plaza-vista-alegre-local-17",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 100.2,
+      "price": 0,
+      "pricePerMonth": 3006,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-17.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-17.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 17 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 100.20 m².\n\nAlquiler: $3,006.00 al mes ($30.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 17 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 100.20 m².\n\nRent: $3,006.00/month ($30.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "100.20 m²",
+        "Alquiler: $3,006.00 al mes ($30.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2039,
+      "title": "Plaza Vista Alegre - Local 18",
+      "slug": "plaza-vista-alegre-local-18",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 100.2,
+      "price": 0,
+      "pricePerMonth": 3006,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-18.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-18.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 18 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 100.20 m².\n\nAlquiler: $3,006.00 al mes ($30.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 18 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 100.20 m².\n\nRent: $3,006.00/month ($30.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "100.20 m²",
+        "Alquiler: $3,006.00 al mes ($30.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2040,
+      "title": "Plaza Vista Alegre - Local 19",
+      "slug": "plaza-vista-alegre-local-19",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 100.2,
+      "price": 0,
+      "pricePerMonth": 3006,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-19.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-19.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 19 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 100.20 m².\n\nAlquiler: $3,006.00 al mes ($30.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 19 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 100.20 m².\n\nRent: $3,006.00/month ($30.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "100.20 m²",
+        "Alquiler: $3,006.00 al mes ($30.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2041,
+      "title": "Plaza Vista Alegre - Local 20",
+      "slug": "plaza-vista-alegre-local-20",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 1131.9,
+      "price": 0,
+      "pricePerMonth": 22638,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-20.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-20.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 20 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 1,131.90 m².\n\nAlquiler: $22,638.00 al mes ($20.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 20 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 1,131.90 m².\n\nRent: $22,638.00/month ($20.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "1,131.90 m²",
+        "Alquiler: $22,638.00 al mes ($20.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2042,
+      "title": "Plaza Vista Alegre - Local 21",
+      "slug": "plaza-vista-alegre-local-21",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 84.7,
+      "price": 0,
+      "pricePerMonth": 2541,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-21.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-21.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 21 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 84.70 m².\n\nAlquiler: $2,541.00 al mes ($30.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 21 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 84.70 m².\n\nRent: $2,541.00/month ($30.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "84.70 m²",
+        "Alquiler: $2,541.00 al mes ($30.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2043,
+      "title": "Plaza Vista Alegre - Local 22",
+      "slug": "plaza-vista-alegre-local-22",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 87.25,
+      "price": 0,
+      "pricePerMonth": 2617.5,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-22.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-22.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 22 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 87.25 m².\n\nAlquiler: $2,617.50 al mes ($30.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 22 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 87.25 m².\n\nRent: $2,617.50/month ($30.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "87.25 m²",
+        "Alquiler: $2,617.50 al mes ($30.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2044,
+      "title": "Plaza Vista Alegre - Local 23",
+      "slug": "plaza-vista-alegre-local-23",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 89.8,
+      "price": 0,
+      "pricePerMonth": 2694,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-23.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-23.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 23 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 89.80 m².\n\nAlquiler: $2,694.00 al mes ($30.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 23 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 89.80 m².\n\nRent: $2,694.00/month ($30.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "89.80 m²",
+        "Alquiler: $2,694.00 al mes ($30.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2045,
+      "title": "Plaza Vista Alegre - Local 24",
+      "slug": "plaza-vista-alegre-local-24",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 91.58,
+      "price": 0,
+      "pricePerMonth": 2747.4,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-24.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-24.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 24 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 91.58 m².\n\nAlquiler: $2,747.40 al mes ($30.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 24 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 91.58 m².\n\nRent: $2,747.40/month ($30.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "91.58 m²",
+        "Alquiler: $2,747.40 al mes ($30.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2046,
+      "title": "Plaza Vista Alegre - Local 26",
+      "slug": "plaza-vista-alegre-local-26",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 96.74,
+      "price": 0,
+      "pricePerMonth": 2902.2,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-26.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-26.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 26 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 96.74 m².\n\nAlquiler: $2,902.20 al mes ($30.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 26 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 96.74 m².\n\nRent: $2,902.20/month ($30.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "96.74 m²",
+        "Alquiler: $2,902.20 al mes ($30.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2047,
+      "title": "Plaza Vista Alegre - Local 27",
+      "slug": "plaza-vista-alegre-local-27",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 96.74,
+      "price": 0,
+      "pricePerMonth": 2902.2,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-27.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-27.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 27 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 96.74 m².\n\nAlquiler: $2,902.20 al mes ($30.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 27 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 96.74 m².\n\nRent: $2,902.20/month ($30.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "96.74 m²",
+        "Alquiler: $2,902.20 al mes ($30.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2048,
+      "title": "Plaza Vista Alegre - Local 28",
+      "slug": "plaza-vista-alegre-local-28",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 96.74,
+      "price": 0,
+      "pricePerMonth": 2902.2,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-28.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-28.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 28 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 96.74 m².\n\nAlquiler: $2,902.20 al mes ($30.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 28 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 96.74 m².\n\nRent: $2,902.20/month ($30.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "96.74 m²",
+        "Alquiler: $2,902.20 al mes ($30.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
+      ]
+    },
+    {
+      "id": 2049,
+      "title": "Plaza Vista Alegre - Local 30",
+      "slug": "plaza-vista-alegre-local-30",
+      "type": "Local",
+      "category": "Comercial",
+      "operation": "Alquiler",
+      "location": "Plaza Vista Alegre, Arraiján, Panamá Oeste",
+      "city": "Panamá Oeste",
+      "district": "Arraiján",
+      "area": 96.74,
+      "price": 0,
+      "pricePerMonth": 2902.2,
+      "bedrooms": 0,
+      "bathrooms": 0,
+      "parkingSpots": 0,
+      "builtYear": null,
+      "featured": false,
+      "status": "available",
+      "hidden": false,
+      "image": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "images": [
+        "/images/properties/plaza-vista-alegre/fachada-1.webp",
+        "/images/properties/plaza-vista-alegre/plano-local-30.webp",
+        "/images/properties/plaza-vista-alegre/fachada-2.webp",
+        "/images/properties/plaza-vista-alegre/interior-1.webp",
+        "/images/properties/plaza-vista-alegre/interior-2.webp"
+      ],
+      "planos": [
+        "/images/properties/plaza-vista-alegre/plano-local-30.webp"
+      ],
+      "thumbnail": "/images/properties/plaza-vista-alegre/fachada-1.webp",
+      "description": "Local comercial 30 en alquiler en Plaza Vista Alegre, Arraiján, en la misma plaza de Super Xtra. Área: 96.74 m².\n\nAlquiler: $2,902.20 al mes ($30.00 por m²). Mantenimiento: $2.50 por m² al mes, adicional al alquiler. ITBMS no incluido. Las fotos son de referencia de la plaza; el plano señala la ubicación de este local.",
+      "description_en": "Commercial space 30 for rent at Plaza Vista Alegre, Arraiján, in the same plaza as Super Xtra. Area: 96.74 m².\n\nRent: $2,902.20/month ($30.00/m²). Maintenance: $2.50/m² per month, in addition to rent. ITBMS tax not included. Photos are for reference of the plaza; the floor plan shows the location of this unit.",
+      "highlights": [
+        "96.74 m²",
+        "Alquiler: $2,902.20 al mes ($30.00 por m²)",
+        "Mantenimiento: $2.50 por m² (adicional)",
+        "ITBMS no incluido",
+        "En la misma plaza de Super Xtra"
+      ],
+      "amenities": [
+        "Estacionamientos en la plaza (226 espacios)",
+        "Super Xtra en la plaza"
       ]
     }
   ]
